@@ -17,7 +17,7 @@ const updateHeader = () => {
 };
 
 const updateActiveLink = () => {
-  let current = sections[0];
+  let current = null;
 
   sections.forEach((section) => {
     if (section.offsetTop <= window.scrollY + 160) {
@@ -49,11 +49,11 @@ if ("IntersectionObserver" in window) {
 }
 
 copyButton?.addEventListener("click", async () => {
-  const email = "your.email@example.com";
+  const email = "namne0512@gmail.com";
 
   try {
     await navigator.clipboard.writeText(email);
-    copyStatus.textContent = "Đã copy email.";
+    copyStatus.textContent = "Email copied.";
   } catch {
     copyStatus.textContent = email;
   }

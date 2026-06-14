@@ -1,36 +1,35 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Student Portfolio | Tên của bạn</title>
+    <title>Minh Hoang Pham Luong | Student Portfolio</title>
     <meta
       name="description"
-      content="Trang portfolio sinh viên với thiết kế hiện đại, sáng, trắng và xanh dương."
+      content="Student portfolio of Minh Hoang Pham Luong, a Computer Engineering student interested in electronics, embedded systems, IoT, TinyML, FPGA, and practical product development."
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <header class="site-header" data-header>
-      <a class="brand" href="#home" aria-label="Về đầu trang">
-        <span class="brand-mark">SP</span>
+      <a class="brand" href="#home" aria-label="Back to top">
+        <span class="brand-mark">MH</span>
         <span>Student Portfolio</span>
       </a>
 
-      <nav class="main-nav" aria-label="Điều hướng chính">
-        <a href="#about">Giới thiệu</a>
-        <a href="#skills">Kỹ năng</a>
-        <a href="#projects">Dự án</a>
-        <a href="#journey">Hành trình</a>
-        <a href="#contact">Liên hệ</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
       </nav>
 
-      <a class="header-action" href="#contact">Hợp tác</a>
+      <a class="header-action" href="#contact">Contact</a>
     </header>
 
     <main>
       <section class="hero section-shell" id="home">
-        <div class="hero-media" aria-label="Ảnh đại diện">
+        <div class="hero-media" aria-label="Profile photo">
           <svg
             class="hero-waves"
             viewBox="0 0 650 760"
@@ -38,180 +37,128 @@
             xmlns="http://www.w3.org/2000/svg"
             aria-hidden="true"
           >
-            <path d="M-18 150C120 42 241 64 356 150C478 242 563 248 675 164" />
-            <path d="M-34 270C107 164 250 166 378 262C498 352 573 372 690 290" />
-            <path d="M-28 396C116 308 258 310 389 396C505 472 584 504 680 430" />
-            <path d="M-12 520C132 448 273 438 400 514C510 580 588 622 664 570" />
+            <path d="M325 770C226 634 149 492 36 342" />
+            <path d="M325 770C261 606 245 410 326 226" />
+            <path d="M325 770C389 606 405 410 324 226" />
+            <path d="M325 770C424 634 501 492 614 342" />
+            <path d="M56 520C184 610 466 610 594 520" />
           </svg>
 
           <div class="portrait-frame">
             <img
-              src="./assets/profile-placeholder.svg"
-              alt="Ảnh chân dung của tôi"
+              src="./assets/profile.jpg"
+              alt="Portrait of Minh Hoang Pham Luong"
               class="portrait"
             />
           </div>
 
           <div class="floating-note">
             <span>GPA</span>
-            <strong>3.7+</strong>
+            <strong>3.2+</strong>
           </div>
         </div>
 
         <div class="hero-content">
-          <p class="eyebrow">Portfolio sinh viên</p>
-          <h1>Xin chào, tôi là <span>Tên của bạn</span>.</h1>
+          <p class="eyebrow">Student portfolio</p>
+          <h1>
+            <span class="intro-line">Hello, I am</span>
+            <span class="name-line">Minh Hoang</span>
+            <span class="name-line">Pham Luong</span>
+          </h1>
           <p class="hero-lead">
-            Sinh viên yêu thích công nghệ, thiết kế trải nghiệm số và xây dựng
-            sản phẩm có tính ứng dụng cao. Tôi tập trung vào cách giải quyết
-            vấn đề rõ ràng, giao diện gọn gàng và code dễ bảo trì.
+            A student passionate about technology, digital experience design,
+            and building practical products with real-world value.
           </p>
 
-          <div class="hero-meta" aria-label="Thông tin tóm tắt">
+          <div class="hero-meta" aria-label="Summary information">
             <div>
-              <span>Chuyên ngành</span>
-              <strong>Công nghệ thông tin</strong>
+              <span>Major</span>
+              <strong>Computer Engineering</strong>
             </div>
             <div>
-              <span>Địa điểm</span>
-              <strong>Việt Nam</strong>
+              <span>Location</span>
+              <strong>Vietnam</strong>
             </div>
             <div>
-              <span>Trạng thái</span>
-              <strong>Sẵn sàng thực tập</strong>
+              <span>Role</span>
+              <strong>Student</strong>
             </div>
           </div>
 
           <div class="hero-actions">
-            <a class="button primary" href="#projects">Xem dự án</a>
-            <a class="button secondary" href="#contact">Liên hệ</a>
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="#contact">Contact Me</a>
           </div>
-        </div>
-      </section>
-
-      <section class="section-shell about-grid reveal" id="about">
-        <div class="section-heading">
-          <p class="eyebrow">Giới thiệu</p>
-          <h2>Học nhanh, làm gọn, luôn ưu tiên kết quả thật.</h2>
-        </div>
-
-        <div class="about-copy">
-          <p>
-            Tôi đang phát triển nền tảng vững chắc về lập trình, phân tích yêu
-            cầu và thiết kế giao diện. Các dự án cá nhân của tôi tập trung vào
-            ứng dụng web, dashboard và công cụ hỗ trợ học tập.
-          </p>
-          <p>
-            Khi làm việc nhóm, tôi thích chia nhỏ bài toán, viết tài liệu ngắn
-            gọn và giữ tiến độ minh bạch để mọi người có thể phối hợp dễ dàng.
-          </p>
-        </div>
-      </section>
-
-      <section class="stats-band reveal" aria-label="Chỉ số nổi bật">
-        <div>
-          <strong>12+</strong>
-          <span>Dự án học tập</span>
-        </div>
-        <div>
-          <strong>4</strong>
-          <span>Học kỳ tiêu biểu</span>
-        </div>
-        <div>
-          <strong>8+</strong>
-          <span>Công nghệ đã sử dụng</span>
-        </div>
-        <div>
-          <strong>100%</strong>
-          <span>Tinh thần học hỏi</span>
         </div>
       </section>
 
       <section class="section-shell reveal" id="skills">
         <div class="section-heading centered">
-          <p class="eyebrow">Kỹ năng</p>
-          <h2>Bộ kỹ năng phù hợp với môi trường học tập và thực tập.</h2>
+          <p class="eyebrow">Skills</p>
+          <h2>Skill Set</h2>
         </div>
 
         <div class="skill-grid">
           <article class="skill-card">
-            <div class="skill-icon">UI</div>
-            <h3>Frontend</h3>
-            <p>HTML, CSS, JavaScript, responsive layout, tư duy component.</p>
+            <div class="skill-icon">HW</div>
+            <h3>Electronics & Hardware</h3>
+            <p>
+              Circuit troubleshooting, waveform analysis, analog and digital
+              electronics, Arduino and ESP32. Currently learning FPGA and
+              digital hardware design.
+            </p>
           </article>
           <article class="skill-card">
-            <div class="skill-icon">BE</div>
-            <h3>Backend Basics</h3>
-            <p>REST API, nền tảng database, authentication flow, cấu trúc rõ ràng.</p>
+            <div class="skill-icon">SW</div>
+            <h3>Programming & Software Development</h3>
+            <p>
+              OOP, data structures and algorithms, C/C++, problem-solving, and
+              basic embedded systems programming.
+            </p>
           </article>
           <article class="skill-card">
-            <div class="skill-icon">UX</div>
-            <h3>Product Mindset</h3>
-            <p>User flow, wireframe, usability, vòng phản hồi, tài liệu ngắn gọn.</p>
+            <div class="skill-icon">EN</div>
+            <h3>Engineering & Learning Skills</h3>
+            <p>
+              Technical analysis, practical solution design, self-learning,
+              adaptability, and project-based engineering experience.
+            </p>
           </article>
           <article class="skill-card">
             <div class="skill-icon">TM</div>
             <h3>Teamwork</h3>
-            <p>Git workflow, lập kế hoạch công việc, thuyết trình, peer review.</p>
+            <p>Git workflow, task planning, presentation, and peer review.</p>
           </article>
         </div>
       </section>
 
       <section class="section-shell projects reveal" id="projects">
         <div class="section-heading">
-          <p class="eyebrow">Dự án</p>
-          <h2>Một vài dự án có thể đưa vào portfolio.</h2>
+          <p class="eyebrow">Projects</p>
         </div>
 
-        <div class="project-grid">
+        <div class="project-grid project-grid-two">
           <article class="project-card">
-            <div class="project-visual project-visual-one">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
             <div class="project-body">
-              <p class="project-type">Web App</p>
-              <h3>Study Planner</h3>
+              <p class="project-type">Robotics</p>
+              <h3>Line-Following Robot</h3>
               <p>
-                Ứng dụng lập lịch học, theo dõi deadline và ưu tiên công việc
-                theo mức độ quan trọng.
+                Designed and tested a sensor-based robot for line tracking,
+                control tuning, and competition-style performance.
               </p>
-              <a href="#contact">Trao đổi thêm</a>
+              <a href="#contact">Discuss this project</a>
             </div>
           </article>
 
           <article class="project-card">
-            <div class="project-visual project-visual-two">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
             <div class="project-body">
-              <p class="project-type">Dashboard</p>
-              <h3>Student Analytics</h3>
+              <p class="project-type">IoT Research</p>
+              <h3>IoT Air Quality Monitoring with TinyML</h3>
               <p>
-                Bảng điều khiển trực quan hóa điểm số, tiến độ học tập và mục
-                tiêu theo từng học kỳ.
+                ESP32-based system combining air quality sensing, TinyML
+                inference, and spatial interpolation for practical monitoring.
               </p>
-              <a href="#contact">Trao đổi thêm</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-visual project-visual-three">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-            <div class="project-body">
-              <p class="project-type">Design System</p>
-              <h3>Campus UI Kit</h3>
-              <p>
-                Tập hợp component giao diện cho các trang thông tin sinh viên,
-                gồm form, table và card.
-              </p>
-              <a href="#contact">Trao đổi thêm</a>
+              <a href="#contact">Discuss this project</a>
             </div>
           </article>
         </div>
@@ -219,38 +166,46 @@
 
       <section class="section-shell journey reveal" id="journey">
         <div class="section-heading centered">
-          <p class="eyebrow">Hành trình</p>
-          <h2>Quá trình học tập và phát triển.</h2>
+          <p class="eyebrow">Journey</p>
+          <h2>Academic and engineering growth.</h2>
         </div>
 
         <div class="timeline">
           <article>
             <span>2024</span>
-            <h3>Bắt đầu xây nền tảng</h3>
-            <p>Học lập trình cơ bản, cấu trúc dữ liệu và phương pháp giải quyết vấn đề.</p>
+            <h3>Started at DUT</h3>
+            <p>
+              Began studying at DUT and built core foundations in engineering,
+              programming, and technical problem-solving.
+            </p>
           </article>
           <article>
             <span>2025</span>
-            <h3>Thực hành dự án web</h3>
-            <p>Làm việc với giao diện responsive, API và quy trình phát triển theo nhóm.</p>
+            <h3>Microcontrollers & Competitions</h3>
+            <p>
+              Started working with microcontrollers and joined competitions to
+              gain practical experience, including a line-following robot race.
+            </p>
           </article>
           <article>
             <span>2026</span>
-            <h3>Sẵn sàng cho thực tập</h3>
-            <p>Hoàn thiện portfolio, chuẩn hóa CV và tìm môi trường để đóng góp thật.</p>
+            <h3>Research, FPGA & Image Processing</h3>
+            <p>
+              Joined a first student research competition and continued learning
+              FPGA development and image processing.
+            </p>
           </article>
         </div>
       </section>
 
       <section class="contact-band reveal" id="contact">
         <div>
-          <p class="eyebrow">Liên hệ</p>
-          <h2>Hãy kết nối nếu bạn cần một sinh viên nghiêm túc, ham học và làm việc có trách nhiệm.</h2>
+          <p class="eyebrow">Contact</p>
+          <h2>Let us connect about engineering projects, internships, and practical product ideas.</h2>
         </div>
 
         <div class="contact-panel">
-          <a href="mailto:your.email@example.com">your.email@example.com</a>
-          <a href="tel:+84000000000">+84 000 000 000</a>
+          <a href="mailto:namne0512@gmail.com">namne0512@gmail.com</a>
           <button type="button" data-copy-email>Copy Email</button>
           <p data-copy-status aria-live="polite"></p>
         </div>
@@ -258,8 +213,8 @@
     </main>
 
     <footer class="site-footer">
-      <p>© <span data-year></span> Tên của bạn. Student Portfolio.</p>
-      <a href="#home">Lên đầu</a>
+      <p>&copy; <span data-year></span> Minh Hoang Pham Luong. Student Portfolio.</p>
+      <a href="#home">Back to top</a>
     </footer>
 
     <script src="./script.js"></script>
