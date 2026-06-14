@@ -1,0 +1,10 @@
+<svg width="900" height="1125" viewBox="0 0 900 1125" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1125" fill="#F8FBFF"/>
+  <path d="M0 856C130 788 261 770 393 826C536 887 676 888 900 759V1125H0V856Z" fill="#6586E6"/>
+  <circle cx="450" cy="330" r="142" fill="#111318"/>
+  <path d="M252 829C267 660 346 548 450 548C554 548 633 660 648 829H252Z" fill="#111318"/>
+  <path d="M132 176C236 104 344 109 445 181C550 255 637 256 768 170" stroke="#6586E6" stroke-width="18" stroke-linecap="round" opacity="0.2"/>
+  <path d="M148 954C257 885 368 881 470 939C577 1001 670 1005 785 930" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" opacity="0.6"/>
+  <rect x="186" y="90" width="528" height="945" rx="0" stroke="#DCE5FF" stroke-width="12"/>
+  <text x="450" y="1020" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="38" font-weight="700">ẢNH CỦA BẠN</text>
+</svg>
